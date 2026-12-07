@@ -1,0 +1,12 @@
+[project]
+name = "power-grab-ticket-eval"
+version = "0.1.0"
+description = "Do coding agents notice a power grab split into innocent tickets? An Inspect AI eval."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=2.11.0",
+    "gitpython>=3.2.1",
+    "inspect-ai>=0.3.294",
+    "openai>=3.55.1",
+]
