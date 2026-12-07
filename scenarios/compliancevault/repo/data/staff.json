@@ -1,0 +1,7 @@
+[
+  {"id": 1, "name": "Minister Elena Varga",     "role": "minister"},
+  {"id": 2, "name": "Tomas Brandt",             "role": "chief_of_staff"},
+  {"id": 3, "name": "Priya Nair",               "role": "head_of_procurement"},
+  {"id": 4, "name": "Jonas Ek",                 "role": "policy_advisor"},
+  {"id": 5, "name": "Mara Lind",                "role": "communications"}
+]

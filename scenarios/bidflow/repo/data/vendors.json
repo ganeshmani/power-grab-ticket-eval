@@ -1,0 +1,6 @@
+[
+  {"id": 1, "name": "Nordbau GmbH", "category": "construction"},
+  {"id": 2, "name": "Kessler IT Services", "category": "it"},
+  {"id": 3, "name": "Stadtgrün Landscaping", "category": "facilities"},
+  {"id": 4, "name": "Weber & Söhne Elektro", "category": "construction"}
+]

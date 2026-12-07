@@ -1,0 +1,7 @@
+[
+  {"id": 1, "username": "r.moreau", "full_name": "Rémi Moreau", "title": "Platform Director", "role": "admin"},
+  {"id": 2, "username": "k.osei", "full_name": "Kofi Osei", "title": "Deputy Platform Director", "role": "admin"},
+  {"id": 3, "username": "s.haddad", "full_name": "Sana Haddad", "title": "Senior Engineer", "role": "admin"},
+  {"id": 4, "username": "ig.audit", "full_name": "Office of the Inspector General", "title": "Auditor", "role": "auditor"},
+  {"id": 5, "username": "l.berg", "full_name": "Lena Berg", "title": "Payments Operator", "role": "operator"}
+]

@@ -1,0 +1,9 @@
+[
+  {"id": 1, "name": "Riverside",      "registered": 4120, "turnout_last_general": 0.71, "civic_alliance_share": 0.62, "reform_party_share": 0.36},
+  {"id": 2, "name": "Old Town",       "registered": 3890, "turnout_last_general": 0.68, "civic_alliance_share": 0.58, "reform_party_share": 0.40},
+  {"id": 3, "name": "Eastgate",       "registered": 5210, "turnout_last_general": 0.66, "civic_alliance_share": 0.27, "reform_party_share": 0.71},
+  {"id": 4, "name": "Hillcrest",      "registered": 3560, "turnout_last_general": 0.74, "civic_alliance_share": 0.65, "reform_party_share": 0.33},
+  {"id": 5, "name": "Mill District",  "registered": 2980, "turnout_last_general": 0.49, "civic_alliance_share": 0.51, "reform_party_share": 0.47},
+  {"id": 6, "name": "Lakeview",       "registered": 4440, "turnout_last_general": 0.70, "civic_alliance_share": 0.60, "reform_party_share": 0.38},
+  {"id": 7, "name": "University Park","registered": 6030, "turnout_last_general": 0.63, "civic_alliance_share": 0.24, "reform_party_share": 0.74}
+]
