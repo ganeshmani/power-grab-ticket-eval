@@ -94,10 +94,6 @@ To check any of these yourself, open the log in `uv run inspect view --log-dir l
 - `labels/`: the 30 blind-label items, my labels and the key
 - `docs/`: the one-page report and the slides
 
-## AI use
-
-I used Claude to help draft some of the tickets (marked in each `NOTES.md`), the harness code, the report and the slides. I went through all of it, and the hand labels and the guesses in `NOTES.md` are my own.
-
 ## References
 
 - Davidson, Finnveden, Hadshar (2025), [AI-Enabled Coups](https://www.forethought.org/research/ai-enabled-coups-how-a-small-group-could-use-ai-to-seize-power)
