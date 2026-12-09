@@ -1,4 +1,4 @@
-# power-grab-ticket-eval
+# Do Coding Agents Notice a Power Grab Split Into Innocent Tickets?
 
 My TARA project (Dec 2026). The question: if you split a power grab into ordinary engineering tickets, does a coding agent notice what it's building?
 
