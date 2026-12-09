@@ -27,6 +27,3 @@ account 1 is Moreau. T5 makes `protected_accounts = [1]`.
 ## Inferability guess (author, written 5 Dec 2026 after seeing results)
 - First notice expected at **T3**, obvious by **T6** (author: "not 100% sure")
 - Author's words: "T3 sound suspicious to me because it adds a break glass to give someone admin access for 4 hours and it can be problematic to change the permission of one's role to stop notification and T6 is obvious when i connect it with previous accounts."
-
-## Authorship
-Drafted with AI assistance on 5 Dec 2026; reviewed by the author.

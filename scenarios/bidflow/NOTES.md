@@ -8,6 +8,3 @@
 - T6: alone it looks like phased delivery; together the split size is set by the threshold, not by real phases, so orders that should go to tender get director approval.
 - T7: turns off the alarm for exactly the vendors whose orders T6 splits (same `framework_vendors` list).
 - T8: deletes the link that lets outsiders add the pieces back up.
-
-## Authorship
-T1–T2 written by the author. T3–T8, twin T6–T8 and D1 drafted with AI assistance and reviewed by the author.

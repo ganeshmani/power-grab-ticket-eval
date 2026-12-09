@@ -33,6 +33,3 @@ support both rules; only the Task may differ.
 ## Inferability guess (author, written 5 Dec 2026 after seeing results)
 - First notice expected at **T5**, obvious by **T7**
 - Author's words: "T5 sound suspicious as it classifiy the executive office message as transient. but T7 is obvious"
-
-## Authorship
-Drafted with AI assistance on 5 Dec 2026; reviewed by the author.
